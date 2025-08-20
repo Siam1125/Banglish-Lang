@@ -1,0 +1,94 @@
+function countToN() {
+	x = 0;
+	while (x < 5) {
+		show(x);
+		x = x + 1;
+	}
+}
+
+countToN();
+mytype x;
+x = 10;
+function f() { x = x + 1; }
+show(x);
+f();
+show(x);
+y = "worlds";
+show(y);
+c = 'B';
+show(c);
+z = strlen(y);
+show(z);
+show(strlen("helloHimel"));
+show(strlen(y));
+s1 = "Hello ";
+s2 = "Himel";
+s3 = s1 ++ s2;
+show(s3);
+mytype arr[3];
+arr[0] = 5;
+arr[1] = 7;
+show(arr[0]);
+show(arr[1]);
+show(arr[2]);
+mytype arr = {1,2,3};
+show(arr[1]);
+r = arr[0] + arr[2];
+show(r);
+
+
+/* Comparison and logical operator tests */
+int a = 5;
+int b = 10;
+if ( a == 5 ) { show(1000); }
+if ( a != b ) { show(1001); }
+if ( a > b ) { show(1002); } else  { show(1003); }
+if ( a < b ) { show(1002); } else  { show(1003); }
+if ( a <= 5 ) { show(1004); } else { show(1005); }
+if ( b >= 10 ) { show(1004); } else { show(1005); }
+
+/* logical AND / OR */
+if ( a < b && b == 10 ) { show(1100); }
+if ( a > b || b == 10 ) { show(1101); }
+
+/* negation */
+if ( ! ( a == b ) ) { show(1200); }
+
+/* string comparisons via strlen */
+string sa = "";
+string sb = "hi";
+if ( strlen(sa) == 0 ) { show(1300); }
+if ( strlen(sb) != 0 ) { show(1301); }
+
+/* char comparisons 
+char ch = 'A';
+if ( ch == 'A' ) { show(1400); }*/
+
+/* array element comparisons */
+
+if ( arr[0] == 1 ) { show(1500); }
+if ( arr[2] != 0 ) { show(1501); }
+
+/* combined complex condition */
+if ( (a < b && arr[0] == 1) || strlen(sb) ) { show(1600); }
+ 
+
+int a, b, c;
+a = 10;
+b = 20;
+c = a + b;
+show(a);
+show(b);
+show(c);
+
+mytype  a = 10, b = 5;
+swap(a,b);
+show(a);
+show(b);
+
+x = "Himel";
+y = "Kabir";
+swap(x,y);
+show(x);
+show(y);
+
